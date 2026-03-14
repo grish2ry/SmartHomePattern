@@ -1,0 +1,22 @@
+global using Models.LightModel;
+global using Services.SmartHomeControllerService;
+global using Interfaces.DeviceInterfaceFactory;
+global using Models.SensorModel;
+global using Models.ThermostatModel;
+global using BrandFactories.AFactory;
+global using BrandFactories.BFactory;
+global using Builders.AutomationBuilder;
+global using Services.AutomationService;
+global using Interfaces.CommandInterface;
+global using Services.Scheduler;
+global using Services.Commands;
+global using Models.Memo;
+global using States.LightState;
+global using States.TempState;
+global using Interfaces.StateInterface;
+global using States.MotionState;
+global using Interfaces.Istateable;
+global using States.Doorstates;
+global using Models.DoorModel;
+global using Services.Composite.MacroComs;
+
